@@ -21,7 +21,7 @@
   tags: ["Agent-Based Model", "Simulation", "Housing Market"]
   links:
     - label: Code
-      url: https://github.com/antoniomf97/LisHABM
+      url: https://github.com/antoniomfernandes/LisHABM
   progress: 15
   goal: "MVP"
 

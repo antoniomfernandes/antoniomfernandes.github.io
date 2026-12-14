@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Personal academic website of António Fernandes: https://antoniomf97.github.io
+Personal academic website of António Fernandes: https://antoniomfernandes.github.io
 
 ## How we work
 - **Explain before editing.** Before changing any file in this repo, say which
